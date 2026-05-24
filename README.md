@@ -8,12 +8,38 @@
 ![CatBoost](https://img.shields.io/badge/CatBoost-GPU-yellow)
 ![Optuna](https://img.shields.io/badge/Optuna-200trials-purple)
 
+![](https://github.com/RafaelGallo/Google-ADS---Machine-learning-predicts-new-leads./blob/main/img/1.png?raw=true)
+
 Supervised Regression + Unsupervised Clustering on Digital Marketing Data
 
 ## 💼 Business Problem
 
-A digital marketing company runs multiple online advertising campaigns across
-different channels, banners, placements, and user engagement levels.
+A digital marketing company manages multiple online advertising campaigns across
+different channels, banners, placements, devices, audiences, and levels of user
+engagement. Each campaign generates a large volume of data related to impressions,
+clicks, conversions, costs, revenue, and customer interactions.
+
+However, analyzing campaign performance manually can be challenging due to the
+high number of variables involved and the dynamic behavior of users across
+different marketing channels. Some campaigns may generate high traffic but low
+conversion, while others may attract fewer users but produce better sales results
+or higher return on investment.
+
+The main business challenge is to understand which factors most influence sales
+performance and to identify groups of campaigns or users with similar behavior.
+This allows the company to optimize marketing investments, improve targeting
+strategies, reduce wasted budget, and increase conversion rates.
+
+This project combines supervised and unsupervised machine learning techniques.
+A supervised regression model is used to predict sales or conversion-related
+outcomes based on campaign characteristics and engagement metrics. In parallel,
+unsupervised clustering is applied to segment campaigns or users into meaningful
+groups according to their performance patterns.
+
+By using these approaches together, the company can move from descriptive
+analysis to predictive and strategic decision-making, supporting better budget
+allocation, campaign optimization, audience segmentation, and performance
+monitoring.
 
 **Notebook 1 — Regression:**
 > Predict campaign revenue before committing ad spend, enabling proactive
